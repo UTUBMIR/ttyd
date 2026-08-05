@@ -1,5 +1,6 @@
 #!/bin/bash
 #
+# test: trigger CI
 # Example:
 #         env BUILD_TARGET=mips ./scripts/cross-build.sh
 #
